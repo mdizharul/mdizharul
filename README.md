@@ -26,4 +26,4 @@ with 3.5+ years in healthcare software, from HL7/FHIR pipelines to AI claim revi
 
 ### Reach me
 
-[LinkedIn](https://linkedin.com/in/izharulansari-66a853220) · mohdizhar7398@gmail.com
+[LinkedIn](https://www.linkedin.com/in/izharul-ansari) · izharkhan2179@gmail.com
