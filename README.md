@@ -10,11 +10,11 @@ with 3.6 years in healthcare software, from HL7/FHIR pipelines to AI claim revie
 
 ### Tech
 
-**AI:** Azure AI Foundry, Azure AI Services, RAG, LangChain, Gemini, prompt engineering, Qdrant, Jina embeddings
-**Backend:** Python, FastAPI, Node.js/Express, ASP.NET Core, C#
-**Frontend:** React, Vite, Tailwind CSS, Power Pages
-**Healthcare:** HL7, FHIR, Mirth Connect, IHE profiles (ITI-38/43/55), HIPAA
-**Data & cloud:** Azure, Snowflake, PostgreSQL, Redis, Docker, CI/CD, Vercel, Render
+- **AI:** Azure AI Foundry, Azure AI Services, RAG, LangChain, Gemini, prompt engineering, Qdrant, Jina embeddings
+- **Backend:** Python, FastAPI, Node.js/Express, ASP.NET Core, C#
+- **Frontend:** React, Vite, Tailwind CSS, Power Pages
+- **Healthcare:** HL7, FHIR, Mirth Connect, IHE profiles (ITI-38/43/55), HIPAA
+- **Data & cloud:** Azure, Snowflake, PostgreSQL, Redis, Docker, CI/CD, Vercel, Render
 
 ### Featured projects
 
