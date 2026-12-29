@@ -1,11 +1,11 @@
 # Hi, I'm Izharul Ansari 👋
 
 **AI Engineer** in Pune, India. I build GenAI apps (RAG, LLMs, vector search) on Azure,
-with 3.5+ years in healthcare software, from HL7/FHIR pipelines to AI claim review.
+with 3.6 years in healthcare software, from HL7/FHIR pipelines to AI claim review.
 
 - 🔭 **Now:** AI Consultant at Prutech Solutions, building an enterprise GenAI app on Azure AI Foundry and Power Pages
-- 🏥 **Before:** Genzeon (2023–2026): 20+ Mirth Connect HL7/FHIR channels, HIPAA-compliant AI medical claim review on Azure AI, clinical dashboards on FHIR APIs (HIP One)
-- 🎓 PG Diploma in Advanced Computing, C-DAC (All India Rank 48) · B.E. Electrical Engineering
+- 🏥 **Before:** Genzeon (2023–2026): HL7/FHIR integrations, HIPAA-compliant AI medical claim review on Azure AI, clinical dashboards on FHIR APIs
+- 🎓 PG Diploma in Advanced Computing, C-DAC · B.E. Electrical Engineering
 - 📜 Microsoft AZ-900, AI-900 · preparing for AI-103
 
 ### Tech
