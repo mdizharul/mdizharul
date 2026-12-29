@@ -21,7 +21,7 @@ with 3.6 years in healthcare software, from HL7/FHIR pipelines to AI claim revie
 | Project | What it does | Stack |
 | --- | --- | --- |
 | [Daily Dua](https://github.com/mdizharul/Daily-dua) · [live](https://daily-dua-kappa.vercel.app) | Screenshot a dua; Gemini extracts Arabic, transliteration and meaning, verified against the Quran API. PWA with memorization modes and a dhikr tracker. | React 19, Vite, Gemini, serverless functions |
-| [RAG news chatbot](https://github.com/mdizharul/ai-news-chatbot-backend) · [live](https://ai-news-chatbot-frontend.vercel.app) | Scrapes news, embeds articles, retrieves with vector search and answers with sources. | Node.js, Gemini, Qdrant, Jina, Redis, React |
+| [RAG news chatbot](https://github.com/mdizharul/ai-news-chatbot-backend) | Scrapes news, embeds articles, retrieves with vector search and answers with sources. | Node.js, Gemini, Qdrant, Jina, Redis, React |
 | [Slack → Snowflake ops bot](https://github.com/mdizharul/metron-slack-snowflake) | Slack slash commands that onboard Snowflake users and reset passwords, with HMAC request signing, replay checks and an allow-list. | Python, FastAPI, Snowflake, Slack API, Render |
 
 ### Reach me
