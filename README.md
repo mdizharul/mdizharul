@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Izharul Ansari 👋
 
-<!--
-**mdizharul/mdizharul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer** in Pune, India. I build GenAI apps (RAG, LLMs, vector search) on Azure,
+with 3.5+ years in healthcare software, from HL7/FHIR pipelines to AI claim review.
 
-Here are some ideas to get you started:
+- 🔭 **Now:** AI Consultant at Prutech Solutions, building an enterprise GenAI app on Azure AI Foundry and Power Pages
+- 🏥 **Before:** Genzeon (2023–2026): 20+ Mirth Connect HL7/FHIR channels, HIPAA-compliant AI medical claim review on Azure AI, clinical dashboards on FHIR APIs (HIP One)
+- 🎓 PG Diploma in Advanced Computing, C-DAC (All India Rank 48) · B.E. Electrical Engineering
+- 📜 Microsoft AZ-900, AI-900 · preparing for AI-103
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech
+
+**AI:** Azure AI Foundry, Azure AI Services, RAG, LangChain, Gemini, prompt engineering, Qdrant, Jina embeddings
+**Backend:** Python, FastAPI, Node.js/Express, ASP.NET Core, C#
+**Frontend:** React, Vite, Tailwind CSS, Power Pages
+**Healthcare:** HL7, FHIR, Mirth Connect, IHE profiles (ITI-38/43/55), HIPAA
+**Data & cloud:** Azure, Snowflake, PostgreSQL, Redis, Docker, CI/CD, Vercel, Render
+
+### Featured projects
+
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [Daily Dua](https://github.com/mdizharul/Daily-dua) · [live](https://daily-dua-kappa.vercel.app) | Screenshot a dua; Gemini extracts Arabic, transliteration and meaning, verified against the Quran API. PWA with memorization modes and a dhikr tracker. | React 19, Vite, Gemini, serverless functions |
+| [RAG news chatbot](https://github.com/mdizharul/ai-news-chatbot-backend) · [live](https://ai-news-chatbot-frontend.vercel.app) | Scrapes news, embeds articles, retrieves with vector search and answers with sources. | Node.js, Gemini, Qdrant, Jina, Redis, React |
+| [Slack → Snowflake ops bot](https://github.com/mdizharul/metron-slack-snowflake) | Slack slash commands that onboard Snowflake users and reset passwords, with HMAC request signing, replay checks and an allow-list. | Python, FastAPI, Snowflake, Slack API, Render |
+
+### Reach me
+
+[LinkedIn](https://linkedin.com/in/izharulansari-66a853220) · mohdizhar7398@gmail.com
