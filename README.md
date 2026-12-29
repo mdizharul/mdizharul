@@ -5,7 +5,7 @@ with 3.6 years in healthcare software, from HL7/FHIR pipelines to AI claim revie
 
 - 🔭 **Now:** AI Consultant at Prutech Solutions, building an enterprise GenAI app on Azure AI Foundry and Power Pages
 - 🏥 **Before:** Genzeon (2023–2026): HL7/FHIR integrations, HIPAA-compliant AI medical claim review on Azure AI, clinical dashboards on FHIR APIs
-- 🎓 PG Diploma in Advanced Computing, C-DAC · B.E. Electrical Engineering
+- 🎓 PG Diploma in Advanced Computing (Computer Science), C-DAC · B.Tech Electrical Engineering
 - 📜 Microsoft AZ-900, AI-900 · preparing for AI-103
 
 ### Tech
